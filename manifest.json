@@ -1,0 +1,22 @@
+{
+  "name": "Alabanzas San Vicente Ferrer",
+  "short_name": "Alabanzas",
+  "description": "Web de alabanzas de la Parroquia San Vicente Ferrer.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#003366",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "logo-parroquia.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo-parroquia.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
